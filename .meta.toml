@@ -3,7 +3,7 @@
 # See the inline comments on how to expand/tweak this configuration file
 [meta]
 template = "default"
-commit-id = "2.13.1"
+commit-id = "2.13.2"
 
 [pre_commit]
 extra_lines = """
@@ -11,4 +11,4 @@ extra_lines = """
 """
 
 [tox]
-test_matrix = {"6.2" = ["*"]}
+test_matrix = {"6.3" = ["*"], "6.2" = ["*"]}
